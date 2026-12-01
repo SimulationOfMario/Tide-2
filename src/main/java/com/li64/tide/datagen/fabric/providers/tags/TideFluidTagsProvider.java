@@ -35,6 +35,14 @@ public class TideFluidTagsProvider extends FabricTagProvider<Fluid> {
         getOrCreateTagBuilder(TideTags.Fluids.CAN_FISH_IN)
                 .forceAddTag(TideTags.Fluids.WATER_FISHING)
                 .forceAddTag(TideTags.Fluids.LAVA_FISHING);
+
+        getOrCreateTagBuilder(TideTags.Fluids.WATER_POOL)
+                .add(Fluids.WATER)
+                .add(Fluids.FLOWING_WATER);
+
+        getOrCreateTagBuilder(TideTags.Fluids.LAVA_POOL)
+                .add(Fluids.LAVA)
+                .add(Fluids.FLOWING_LAVA);
     }
 }
 //?}

@@ -60,6 +60,9 @@ public class TideTags {
         public static final TagKey<Fluid> CAN_FISH_IN = TagKey.create(Registries.FLUID, Tide.resource("can_fish_in"));
         public static final TagKey<Fluid> WATER_FISHING = TagKey.create(Registries.FLUID, Tide.resource("types/water_fishing"));
         public static final TagKey<Fluid> LAVA_FISHING = TagKey.create(Registries.FLUID, Tide.resource("types/lava_fishing"));
+
+        public static final TagKey<Fluid> WATER_POOL = TagKey.create(Registries.FLUID, Tide.resource("pools/water"));
+        public static final TagKey<Fluid> LAVA_POOL = TagKey.create(Registries.FLUID, Tide.resource("pools/lava"));
     }
 
     public static class Entities {

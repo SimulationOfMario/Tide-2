@@ -11,6 +11,7 @@ import net.minecraft.util.RandomSource;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.biome.Biome;
+import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.storage.loot.LootParams;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
@@ -65,5 +66,11 @@ public record FishingContext(
                 .withParameter(LootContextParams.THIS_ENTITY, hook)
                 .withLuck(luck)
                 .create(LootContextParamSets.FISHING);
+    }
+
+    public FluidState getFluidState() {
+        return hook != null
+                ? hook.getFluidState()
+                : level.getFluidState(blockPos);
     }
 }
